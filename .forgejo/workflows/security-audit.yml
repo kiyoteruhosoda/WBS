@@ -44,7 +44,7 @@ jobs:
     container:
       # ci-lang image with osv-scanner baked in (deploy-repo host/services/builders/ci-lang).
       # The weekly builder rebuild swaps this digest.
-      image: hub.nolumia.com:5000/builder/ci-node24@sha256:2dbd22f8fc0ae7fb484242212af0b36c83aa023cc961257ab71637ef5e35c0e0
+      image: hub.nolumia.com:5000/builder/ci-node24@sha256:6978c0458863465904af419a578a4751c293de9852ef5155ea46f7290ca532b1
     steps:
       - uses: actions/checkout@v6
       - name: Audit uv.lock
@@ -59,7 +59,7 @@ jobs:
     container:
       # ci-lang image with osv-scanner baked in (deploy-repo host/services/builders/ci-lang).
       # The weekly builder rebuild swaps this digest.
-      image: hub.nolumia.com:5000/builder/ci-node24@sha256:2dbd22f8fc0ae7fb484242212af0b36c83aa023cc961257ab71637ef5e35c0e0
+      image: hub.nolumia.com:5000/builder/ci-node24@sha256:6978c0458863465904af419a578a4751c293de9852ef5155ea46f7290ca532b1
     steps:
       - uses: actions/checkout@v6
       # What reaches users blocks; the build and test tools only report (deploy-repo ADR-0003, ADR-0074, the owner's
