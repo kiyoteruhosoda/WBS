@@ -12,7 +12,11 @@ from datetime import date
 from src.infrastructure.database.models import TaskModel, WorkLogModel
 from src.presentation.api.dependencies import get_db
 from tests.integration.api.test_auth import ISSUER, sign_in, sso_provider  # noqa: F401
-from tests.integration.api.test_machine_assigned_tasks import TRACKER_MACHINE, _as, client  # noqa: F401
+from tests.integration.api.test_machine_assigned_tasks import (  # noqa: F401
+    TRACKER_MACHINE,
+    _as,
+    client,
+)
 
 URL = "/api/machine/closed-periods/2026-10-16"
 

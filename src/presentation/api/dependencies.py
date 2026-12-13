@@ -20,7 +20,7 @@ from src.application.use_cases.project_member_use_cases import ProjectMemberUseC
 from src.application.use_cases.task_removal_use_cases import TaskRemovalUseCases
 from src.application.use_cases.task_use_cases import TaskUseCases
 from src.application.user_clock import UserClock
-from src.domain.exceptions import AuthenticationError
+from src.domain.exceptions import AccessDeniedError, AuthenticationError
 from src.infrastructure.auth.auth_settings import SINGLE_USER_ID, AuthMode, AuthSettings
 from src.infrastructure.auth.jwt_session_tokens import JwtSessionTokens
 from src.infrastructure.database.session import get_db_session
@@ -100,6 +100,20 @@ def get_machine_reader_user(
 
 
 MachineReaderUserDep = Annotated[AuthenticatedUserDTO, Depends(get_machine_reader_user)]
+
+
+def get_machine_writer_user(user: MachineReaderUserDep, settings: AuthSettingsDep) -> AuthenticatedUserDTO:
+    """The user for machine **write** endpoints: the client must also be in ``MACHINE_WRITER_CLIENT_IDS``.
+
+    Readers that are not writers get 403, so a read-only machine client (the MCP server, nolumiatask #1293)
+    cannot change anything even though it may read.
+    """
+    if (user.machine_client_id or "") not in settings.machine_writer_client_ids:
+        raise AccessDeniedError("This machine client may only read")
+    return user
+
+
+MachineWriterUserDep = Annotated[AuthenticatedUserDTO, Depends(get_machine_writer_user)]
 
 
 def get_project_member_use_cases(db: DbDep, auth: AuthSettingsDep) -> ProjectMemberUseCases:
