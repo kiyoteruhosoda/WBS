@@ -75,6 +75,9 @@ class AuthSettings:
     machine_audience: str = ""
     #: **Machine** ``client_id``s of apps allowed to read/write on a user's behalf (Tracker's server. ADR-0056).
     machine_reader_client_ids: frozenset[str] = frozenset()
+    #: Of those, the ``client_id``s also allowed to **write** (Tracker's closing periods). A reader not listed
+    #: here gets 403 on write endpoints, so a client can be given read-only access (nolumiatask #1293).
+    machine_writer_client_ids: frozenset[str] = frozenset()
 
     @property
     def sso_enabled(self) -> bool:
@@ -232,4 +235,5 @@ def load_auth_settings() -> AuthSettings:
         machine_private_key_kid=os.getenv("MACHINE_PRIVATE_KEY_KID", "").strip() or None,
         machine_audience=os.getenv("MACHINE_AUDIENCE", "").strip(),
         machine_reader_client_ids=_env_list("MACHINE_READER_CLIENT_IDS"),
+        machine_writer_client_ids=_env_list("MACHINE_WRITER_CLIENT_IDS"),
     )

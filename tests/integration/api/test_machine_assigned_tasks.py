@@ -37,11 +37,13 @@ def _machine_claims(**overrides) -> dict:
     return claims
 
 
-def _make_app(database_path, monkeypatch, provider, *, audience: str, readers: str):
+def _make_app(database_path, monkeypatch, provider, *, audience: str, readers: str, writers: str | None = None):
     for key, value in OIDC_ENV.items():
         monkeypatch.setenv(key, value)
     monkeypatch.setenv("MACHINE_AUDIENCE", audience)
     monkeypatch.setenv("MACHINE_READER_CLIENT_IDS", readers)
+    # Tracker writes its closings; by default the readers given here may also write.
+    monkeypatch.setenv("MACHINE_WRITER_CLIENT_IDS", readers if writers is None else writers)
     from main import create_app
 
     app = create_app(db_path=database_path)

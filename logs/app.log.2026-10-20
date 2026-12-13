@@ -1,0 +1,676 @@
+{"timestamp": "2026-10-20T05:13:46.475854Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:46.476000Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:46.480175Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:46.480245Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:46.715108Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:46.715176Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:46.719163Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:46.719213Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:46.904329Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:46.904497Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:46.909056Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:46.909115Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:47.088540Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:47.088607Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:47.093377Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:47.093490Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:47.201281Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:47.201352Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:47.205818Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:47.205892Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:47.317090Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:47.317205Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:47.324384Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:47.324462Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:47.465611Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:47.465662Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:47.469296Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:47.469355Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:47.600992Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:47.601051Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:47.606463Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:47.606563Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:47.728045Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:47.728103Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:47.731888Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:47.731963Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:47.851005Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:47.851084Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:47.857276Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:47.857385Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:48.203929Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:48.203978Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:48.207254Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:48.207352Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:48.358672Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:48.358724Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:48.362287Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:48.362351Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:48.607686Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:48.607787Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:48.616893Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:48.617080Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:48.823028Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:48.824297Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:48.830983Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:48.831363Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:49.157485Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:49.157913Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:49.161890Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:49.161957Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:49.333622Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:49.333711Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:49.339820Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:49.340042Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:49.551412Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:49.551708Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:49.556642Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:49.556711Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:49.739677Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:49.739746Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:49.743917Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:49.744047Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:49.875047Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:49.875180Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:49.881563Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:49.881647Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:50.175341Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:50.175385Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:50.179489Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:50.179551Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:50.350581Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:50.350916Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:50.357869Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:50.359200Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:50.664059Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:50.664128Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:50.674862Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:50.674923Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:50.882170Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:50.882239Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:50.886503Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:50.886555Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:51.103034Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:51.103087Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:51.107546Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:51.107638Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:51.267341Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:51.267434Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:51.273238Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:51.273350Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:51.430374Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:51.430473Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:51.436782Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:51.436861Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:51.745835Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:51.745892Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:51.749409Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:51.749463Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:51.934528Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:51.934590Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:51.938829Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:51.938890Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:52.213186Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:52.213266Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:52.220245Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:52.220343Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:52.566400Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:52.566509Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:52.571624Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:52.581947Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:52.583694Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:52.587678Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:52.588660Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:52.596886Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:52.604788Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:52.617121Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:52.618430Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:52.630688Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:52.635280Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:52.635877Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:52.638125Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:52.639207Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:52.639942Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:52.643526Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:52.644953Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:52.646661Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:52.648856Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:52.653239Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0019 -> 0020, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:52.655192Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0020 -> 0021, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:52.657351Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0021 -> 0022, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:52.660458Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0022 -> 0023, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:52.662874Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0023 -> 0024, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:52.679240Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0024 -> 0025, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:52.680572Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0025 -> 0026, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:52.859078Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:52.859163Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:52.862623Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:52.869522Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:52.870920Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:52.873782Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:52.874515Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:52.883106Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:52.890708Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:52.900631Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:52.901885Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:52.937968Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:52.942949Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:52.943633Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:52.945716Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:52.946612Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:52.947275Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:52.948493Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:52.949236Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:52.950111Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:52.951312Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:52.953381Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0019 -> 0020, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:52.954026Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0020 -> 0021, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:52.954805Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0021 -> 0022, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:52.956096Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0022 -> 0023, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:52.957250Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0023 -> 0024, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:52.965987Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0024 -> 0025, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:52.966770Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0025 -> 0026, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:52.972563Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:52.972632Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:52.972787Z", "level": "INFO", "logger": "alembic.runtime.plugins", "message": "setting up autogenerate plugin alembic.autogenerate.schemas"}
+{"timestamp": "2026-10-20T05:13:52.972829Z", "level": "INFO", "logger": "alembic.runtime.plugins", "message": "setting up autogenerate plugin alembic.autogenerate.tables"}
+{"timestamp": "2026-10-20T05:13:52.972880Z", "level": "INFO", "logger": "alembic.runtime.plugins", "message": "setting up autogenerate plugin alembic.autogenerate.types"}
+{"timestamp": "2026-10-20T05:13:52.972929Z", "level": "INFO", "logger": "alembic.runtime.plugins", "message": "setting up autogenerate plugin alembic.autogenerate.constraints"}
+{"timestamp": "2026-10-20T05:13:52.972964Z", "level": "INFO", "logger": "alembic.runtime.plugins", "message": "setting up autogenerate plugin alembic.autogenerate.defaults"}
+{"timestamp": "2026-10-20T05:13:52.972995Z", "level": "INFO", "logger": "alembic.runtime.plugins", "message": "setting up autogenerate plugin alembic.autogenerate.comments"}
+{"timestamp": "2026-10-20T05:13:53.026888Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.027003Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.030347Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:53.046302Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:53.048381Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:53.052859Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:53.053994Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:53.065837Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:53.079817Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:53.103029Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:53.104889Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:53.130025Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:53.139551Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:53.141170Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:53.144799Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:53.146466Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:53.147743Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:53.150339Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:53.151893Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:53.153509Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:53.156496Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:53.160668Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0019 -> 0020, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:53.161326Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0020 -> 0021, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:53.162080Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0021 -> 0022, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:53.163355Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0022 -> 0023, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:53.164750Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0023 -> 0024, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:53.176180Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0024 -> 0025, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:53.176894Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0025 -> 0026, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:53.199333Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.199412Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.204115Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.204196Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.208556Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0026 -> 0025, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:53.261997Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0025 -> 0024, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:53.279912Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0024 -> 0023, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:53.294156Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0023 -> 0022, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:53.304908Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0022 -> 0021, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:53.306393Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0021 -> 0020, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:53.307214Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0020 -> 0019, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:53.322212Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0019 -> 0018, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:53.332488Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0018 -> 0017, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:53.333140Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0017 -> 0016, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:53.347997Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0016 -> 0015, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:53.350335Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0015 -> 0014, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:53.351982Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0014 -> 0013, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:53.361611Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0013 -> 0012, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:53.364614Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0012 -> 0011, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:53.366522Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0011 -> 0010, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:53.374845Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0010 -> 0009, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:53.383711Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0009 -> 0008, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:53.403857Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0008 -> 0007, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:53.429058Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0007 -> 0006, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:53.448662Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0006 -> 0005, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:53.461573Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0005 -> 0004, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:53.469761Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0004 -> 0003, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:53.470683Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0003 -> 0002, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:53.471896Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0002 -> 0001, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:53.472512Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0001 -> , baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:53.483429Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.483506Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.485265Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.485326Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.488692Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:53.494473Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:53.497323Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:53.500850Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:53.501661Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:53.509865Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:53.522323Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:53.532077Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:53.533112Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:53.547533Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:53.553122Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:53.559764Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:53.562448Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:53.563506Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:53.564391Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:53.565813Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:53.566690Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:53.567672Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:53.568979Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:53.570987Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0019 -> 0020, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:53.571643Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0020 -> 0021, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:53.572407Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0021 -> 0022, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:53.573710Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0022 -> 0023, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:53.574856Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0023 -> 0024, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:53.585145Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0024 -> 0025, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:53.586245Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0025 -> 0026, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:53.622202Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.622336Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.632422Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.632528Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.641715Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:53.691995Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:53.694071Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:53.699290Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:53.700400Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:53.713517Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:53.727111Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:53.745531Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:53.747453Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:53.770851Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:53.779431Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:53.780758Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:53.783973Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:53.785831Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:53.786995Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:53.788960Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:53.790118Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:53.791748Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:53.793732Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:53.797716Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0019 -> 0020, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:53.798901Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0020 -> 0021, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:53.800199Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0021 -> 0022, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:53.802523Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0022 -> 0023, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:53.804521Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0023 -> 0024, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:53.821413Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0024 -> 0025, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:53.823314Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0025 -> 0026, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:53.833590Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.833713Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.837663Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.837726Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.868962Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.869088Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.874705Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:53.882530Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:53.883989Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:53.887497Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:53.888370Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:53.895071Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:53.902190Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:53.911585Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:53.912642Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:53.923392Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:53.928006Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:53.928651Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:53.930480Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:53.931303Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:53.931903Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:53.933023Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:53.933726Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:53.934484Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:53.935596Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:53.937795Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0019 -> 0020, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:53.938536Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0020 -> 0021, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:53.939317Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0021 -> 0022, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:53.940610Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0022 -> 0023, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:53.941775Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0023 -> 0024, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:53.949846Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0024 -> 0025, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:53.950584Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0025 -> 0026, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:53.958304Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.958359Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.960944Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:53.978848Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.978923Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.982411Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running stamp_revision  -> 0001"}
+{"timestamp": "2026-10-20T05:13:53.983089Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:53.983150Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:53.985553Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:53.986821Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:53.989687Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:53.990605Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:53.999024Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:54.011865Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:54.032878Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:54.034820Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:54.057835Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:54.070334Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:54.071603Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:54.074835Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:54.076581Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:54.078060Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:54.080034Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:54.081236Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:54.082722Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:54.084702Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:54.089545Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0019 -> 0020, tasks.archived_at: 打刻や実績のあるタスクは消さずに「しまう」（task #388 / ADR-0046）"}
+{"timestamp": "2026-10-20T05:13:54.091035Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0020 -> 0021, work_breaks: 休み（WinTrack、task #392 / ADR-0048）"}
+{"timestamp": "2026-10-20T05:13:54.093067Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0021 -> 0022, pc_activity: PC を使っていた時間（WinTrack、task #397 / ADR-0049）"}
+{"timestamp": "2026-10-20T05:13:54.095878Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0022 -> 0023, auto_time_entry_receipts に受け取った区間を足す（WinTrack の打刻を伸ばす、task #400 / ADR-0050）"}
+{"timestamp": "2026-10-20T05:13:54.098117Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0023 -> 0024, project_members と tasks.assignee_user_id: プロジェクトを共有し、タスクに担当者を付ける（task #544 / ADR-0055）"}
+{"timestamp": "2026-10-20T05:13:54.114019Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0024 -> 0025, work_logs.tracker_first_day: Tracker で締めた時間を受け取る（task #540 / ADR-0056）"}
+{"timestamp": "2026-10-20T05:13:54.115686Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0025 -> 0026, メンバーの 1 日の工数・従事率、チームの稼働する曜日と休日、各人の休み、タスクのアサイン比率（task #554 / ADR-0058）"}
+{"timestamp": "2026-10-20T05:13:54.124669Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.124807Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.233005Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.233127Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.237698Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:54.264780Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.264858Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.269484Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:54.304543Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.304631Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.310792Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.310855Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.315018Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:54.355874Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:54.358958Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:54.370662Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.370786Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.373995Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:54.378289Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.378361Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.381476Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0004 -> 0003, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:54.390374Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.390501Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.395071Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:54.432467Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:54.434967Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:54.440449Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:54.446370Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.446502Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.452019Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:54.475110Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.475293Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.479840Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0005 -> 0004, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:54.503726Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.503847Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.510027Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:54.554714Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:54.557064Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:54.562452Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:54.563980Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:54.580067Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.580193Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.585724Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:54.605199Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.605300Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.609577Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0006 -> 0005, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:54.630958Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.631047Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.637788Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:54.676760Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:54.678918Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:54.688002Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:54.688808Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:54.697848Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:54.711540Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.711628Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.714955Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:54.733308Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.733372Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.736575Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0007 -> 0006, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:54.930778Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.930864Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:54.934972Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:54.961913Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:54.963173Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:54.966091Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:54.966864Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:54.973889Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:54.983432Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:54.997672Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:54.997738Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.000909Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.009783Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.009903Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.014493Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0008 -> 0007, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.041771Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.041902Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.048726Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:55.088617Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:55.090674Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:55.094872Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:55.095906Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:55.104145Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:55.111691Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:55.123530Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.130779Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.130873Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.133955Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:55.163783Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.163883Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.168126Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0009 -> 0008, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:55.195302Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.195420Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.201416Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:55.236882Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:55.292445Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:55.295940Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:55.296714Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:55.305033Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:55.311892Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:55.322722Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.323803Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:55.341694Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.341781Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.349995Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:55.363728Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.363805Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.366670Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0010 -> 0009, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:55.385917Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.386055Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.395038Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:55.429781Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:55.435205Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:55.438455Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:55.439248Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:55.445866Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:55.453442Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:55.467180Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.469039Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:55.480725Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:55.485603Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:55.486338Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:55.493637Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.493745Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.507296Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:55.517817Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.517921Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.521910Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0013 -> 0012, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:55.537588Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.537686Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.543210Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:55.585409Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:55.588787Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:55.595746Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:55.597542Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:55.619279Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:55.634348Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:55.650191Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.651326Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:55.671735Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:55.677810Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:55.678706Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:55.682001Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:55.686766Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.686839Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.690506Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:55.694700Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.694755Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.697222Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0014 -> 0013, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:55.714922Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.715033Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.719076Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:55.745060Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:55.747826Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:55.751484Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:55.752348Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:55.767417Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:55.775647Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:55.785617Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.788781Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:55.810087Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:55.815108Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:55.816003Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:55.818361Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:55.819336Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:55.819971Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:55.825081Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.825171Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.828417Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:55.831330Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.831389Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.833757Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0016 -> 0015, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:55.843104Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.843191Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.847088Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:55.891350Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:55.892884Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:55.896360Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:55.897249Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:55.905104Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:55.912668Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:55.927526Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:55.929046Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:55.941197Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:55.950407Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.950512Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.957178Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:55.961072Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.961148Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.964504Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running downgrade 0011 -> 0010, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:55.975265Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:55.975466Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:55.993118Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade  -> 0001, baseline: Alembic 導入前の create_all + 手書きの列補完が作っていた形"}
+{"timestamp": "2026-10-20T05:13:56.035458Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0001 -> 0002, time_entries: 打刻（Start / Stop のタイムトラッカー。task #154 / ADR-0008）"}
+{"timestamp": "2026-10-20T05:13:56.038520Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0002 -> 0003, 予定（calendar_events と例外・移動）と営業日カレンダー（business_calendars と祝日）"}
+{"timestamp": "2026-10-20T05:13:56.043900Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0003 -> 0004, tasks.remaining_hours: 手で持つ残（task #165 / ADR-0010）"}
+{"timestamp": "2026-10-20T05:13:56.049777Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0004 -> 0005, closing_periods: 締めの確定（task #161 / ADR-0012）と、work_logs の出どころの列"}
+{"timestamp": "2026-10-20T05:13:56.060872Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0005 -> 0006, calendar_events の通知の列（task #183 / ADR-0021）"}
+{"timestamp": "2026-10-20T05:13:56.070513Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0006 -> 0007, projects: 入れ子のプロジェクトと、タスク・マイルストーンの所属（task #187 / ADR-0024）"}
+{"timestamp": "2026-10-20T05:13:56.133591Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0007 -> 0008, 予定の分類（予定 / タスク）と、タスクの回の「済み」（task #190 / ADR-0025）"}
+{"timestamp": "2026-10-20T05:13:56.136258Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0008 -> 0009, 予定のカレンダーを複数に・表示の組み合わせ（task #191 / ADR-0027）"}
+{"timestamp": "2026-10-20T05:13:56.158128Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0009 -> 0010, 休みの 4 層（営業日・会社の公休・私の休み・日本の祝日）（task #191 / ADR-0029）"}
+{"timestamp": "2026-10-20T05:13:56.166888Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0010 -> 0011, projects.code: 任意のプロジェクトコード（task #187）"}
+{"timestamp": "2026-10-20T05:13:56.168047Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0011 -> 0012, 端末への通知（Web Push）: 購読・種類の設定・送った記録（task #193 / ADR-0031）"}
+{"timestamp": "2026-10-20T05:13:56.171322Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0012 -> 0013, 古い営業日カレンダーを畳み、休みの 4 層に一本化する（task #191 / ADR-0032）"}
+{"timestamp": "2026-10-20T05:13:56.172707Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0013 -> 0014, 予定のカレンダーに「仕事 / プライベート」（task #191 / ADR-0033）"}
+{"timestamp": "2026-10-20T05:13:56.173826Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0014 -> 0015, 取り込んだカレンダー（外の iCalendar を読み込む）（task #196 / ADR-0037）"}
+{"timestamp": "2026-10-20T05:13:56.175748Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0015 -> 0016, 休日カレンダーの初期名を直す（task #310）"}
+{"timestamp": "2026-10-20T05:13:56.177149Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0016 -> 0017, time_entries.client_ref: 自動の打刻の送り直しを見分ける（WinTrack、task #379 / ADR-0042）"}
+{"timestamp": "2026-10-20T05:13:56.179591Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0017 -> 0018, tracking_rules: PC の自動記録の規則（WinTrack、task #381 / ADR-0043）"}
+{"timestamp": "2026-10-20T05:13:56.186686Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:56.186753Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:56.189445Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Running upgrade 0018 -> 0019, 自動の打刻の送り方（fill / override）と、受け取りの控え・切り抜きの記録（WinTrack、task #386 / ADR-0045）"}
+{"timestamp": "2026-10-20T05:13:56.206077Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:56.206173Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:56.212125Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:56.212221Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:56.398684Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:56.398741Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:56.402569Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:56.402632Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:56.569760Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:56.569879Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:56.576603Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:56.576680Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:56.829264Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:56.829315Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:56.833560Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:56.833666Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:56.979198Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:56.979252Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:56.982909Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:56.982958Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:57.161410Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:57.161497Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:57.165530Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:57.165602Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:57.569256Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:57.569309Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:57.573094Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:57.573160Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:57.798273Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:57.798361Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:57.801801Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:57.801853Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:57.971979Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:57.972167Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:57.980149Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:57.980350Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:58.208709Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:58.208767Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:58.213640Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:58.213723Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:58.626205Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:58.626253Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:58.653357Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:58.653465Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:58.944939Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:58.944990Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:58.948407Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:58.948460Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:59.111430Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:59.111483Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:59.115213Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:59.115272Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:59.404069Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:59.404124Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:59.408552Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:59.408620Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:59.632968Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:59.633057Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:59.638759Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:59.638901Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:13:59.848497Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:13:59.848559Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:13:59.851894Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:13:59.851964Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:14:00.467930Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:14:00.468020Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:14:00.473728Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:14:00.473855Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:14:00.751863Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:14:00.751984Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:14:00.758478Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:14:00.758561Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:14:01.183156Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:14:01.183251Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:14:01.188355Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:14:01.188425Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:19:28.578928Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:19:28.579019Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:19:28.583241Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:19:28.583303Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:19:29.161880Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:19:29.161939Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:19:29.166100Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:19:29.166217Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:19:29.369199Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:19:29.369306Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:19:29.374992Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:19:29.375093Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:19:29.534150Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:19:29.534251Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:19:29.538366Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:19:29.538440Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:19:29.673658Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:19:29.673725Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:19:29.677696Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:19:29.677764Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
+{"timestamp": "2026-10-20T05:19:29.825008Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Context impl SQLiteImpl."}
+{"timestamp": "2026-10-20T05:19:29.825061Z", "level": "INFO", "logger": "alembic.runtime.migration", "message": "Will assume non-transactional DDL."}
+{"timestamp": "2026-10-20T05:19:29.828382Z", "level": "INFO", "logger": "src.presentation.api.push_dispatch", "message": "端末への通知は送りません（鍵の設定がありません）", "event": "push.dispatch.disabled"}
+{"timestamp": "2026-10-20T05:19:29.828456Z", "level": "INFO", "logger": "src.presentation.api.calendar_feed_refresh", "message": "カレンダーの購読は使えません（封じる鍵の設定がありません）", "event": "calendar.import.subscription_disabled"}
