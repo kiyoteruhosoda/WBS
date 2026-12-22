@@ -2,6 +2,10 @@
 
 完了した重要な変更の要約（新しいものを上に）。詳しい経緯は `history/` を参照。
 
+## 2026-12-22（MUI の中のスタイルの部品を emotion から styled-components に替えた。ADR-0077・nolumiatask #1412）
+
+- 更新の止まっている emotion をやめ、MUI が用意している差し替えの部品を使う。画面のコードは変えていない。
+
 ## 2026-12-22（メモの Markdown の表示を自作にし、react-markdown を外した。ADR-0076・nolumiatask #1410）
 
 - 更新が止まっている react-markdown（最後の版 2025-03-07）をやめ、`MarkdownText` に替えた。一緒に入っていた部品 78 個も消えた。
