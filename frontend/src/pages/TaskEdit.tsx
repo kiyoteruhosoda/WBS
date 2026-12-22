@@ -6,7 +6,6 @@ import {
   CircularProgress, Alert, Table, TableBody, TableCell, TableHead, TableRow,
   IconButton, Paper, Tab, Tabs, InputLabel,
 } from '@mui/material';
-import ReactMarkdown from 'react-markdown';
 import { getTask, createTask, updateTask, getTaskDependencies, addDependency, removeDependency } from '../api/tasks';
 import { getWorklogs, createWorklog, deleteWorklog } from '../api/worklogs';
 import { getCategories } from '../api/categories';
@@ -19,6 +18,7 @@ import type { PriorityBand } from '../utils/format';
 import { useI18n } from '../i18n';
 import { ds } from '../theme';
 import { PlusIcon, TrashIcon } from '../components/icons';
+import MarkdownText from '../components/MarkdownText';
 import TaskRemovalDialog from '../components/tasks/TaskRemovalDialog';
 import { milestoneReachable, parseScope, pickableProjects } from '../projects/projectScope';
 import { useProjectScope } from '../projects/useProjectScope';
@@ -333,7 +333,7 @@ const TaskEdit: React.FC = () => {
             <FieldLabel>{t('taskEdit.memoLabel')}</FieldLabel>
             {memoPreview ? (
               <Paper variant="outlined" sx={{ p: '12px', minHeight: 96, fontSize: 14 }}>
-                <ReactMarkdown>{form.memo}</ReactMarkdown>
+                <MarkdownText>{form.memo}</MarkdownText>
               </Paper>
             ) : (
               <TextField

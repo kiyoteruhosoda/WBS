@@ -130,7 +130,7 @@ MVPのゴールは「タスクを登録すること」ではなく、**「今日
 | ルーティング   | React Router                 |
 | カレンダー    | FullCalendar                 |
 | ガントチャート  | gantt-task-react             |
-| Markdown | react-markdown               |
+| Markdown | 自作（`MarkdownText`。ADR-0076） |
 | ビルド      | Vite                         |
 
 ### 3.3.2 Backend
